@@ -1,0 +1,56 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Balloons Container -->
+  <div class="balloons">
+    <div class="balloon red"></div>
+    <div class="balloon blue"></div>
+    <div class="balloon green"></div>
+    <div class="balloon yellow"></div>
+    <div class="balloon pink"></div>
+  </div>
+
+  <!-- Landing Page -->
+  <div class="container">
+    <h1 class="glow">🎉 Happy Birthday, [Her Name]! 🎂</h1>
+    <p class="subtitle">Wishing you a day full of love & happiness ❤️</p>
+    <button onclick="enterSite()" class="btn">Click for a Surprise 🎁</button>
+  </div>
+
+  <!-- Hidden Surprise Section -->
+  <div class="hidden surprise">
+    <h2 class="message">💖 You are truly special! 💖</h2>
+    <p class="note">
+      On your birthday, I just want you to know how much you mean to me.  
+      You light up every room you walk into, and I hope this year brings you endless happiness 🌸
+    </p>
+    <div class="photos">
+      <img src="assets/photo1.jpeg" alt="Memory 1">
+      <img src="assets/photo2.jpeg" alt="Memory 2">
+      <img src="assets/photo3.jpeg" alt="Memory 3">
+    </div>
+    <!-- Slideshow Modal -->
+    <div id="slideshowModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImg">
+        <div id="caption"></div>
+    </div>
+  
+  </div>
+
+  <canvas id="confetti"></canvas>
+  <audio id="birthdaySong" src="assets/song.mp3" preload="auto"></audio>
+  <button id="musicBtn" class="music-btn">🔊 Stop Music</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
